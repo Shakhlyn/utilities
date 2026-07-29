@@ -38,7 +38,12 @@ def sanitize_url(url: str) -> str:
 
 # ── Core download function ────────────────────────────────────────────────────
 def build_command(url: str, args) -> list[str]:
-    cmd = ["yt-dlp"]
+    # cmd = ["yt-dlp"]
+    cmd = [
+    "yt-dlp",
+    "--js-runtimes",
+    "node",
+]
 
     # ── Output path ──
     if args.output:
