@@ -1,0 +1,867 @@
+{
+  "_comment": "Tokens are best-guess slugs. Run `python eu_hunt.py check --prune` before trusting this file: it deletes dead entries and flags the survivors verified. Add companies with `python eu_hunt.py add \"Name\" <careers-url> --region UK`.",
+  "target_split": {
+    "UK": 0.4,
+    "Nordics": 0.2,
+    "Baltics": 0.15,
+    "Netherlands": 0.15,
+    "Ireland": 0.05,
+    "Germany": 0.05
+  },
+  "companies": [
+    {
+      "name": "Monzo",
+      "ats": "greenhouse",
+      "token": "monzo",
+      "region": "UK",
+      "verified": false
+    },
+    {
+      "name": "Wise",
+      "ats": "greenhouse",
+      "token": "wise",
+      "region": "UK",
+      "verified": false
+    },
+    {
+      "name": "Starling Bank",
+      "ats": "greenhouse",
+      "token": "starlingbank",
+      "region": "UK",
+      "verified": false
+    },
+    {
+      "name": "Revolut",
+      "ats": "greenhouse",
+      "token": "revolut",
+      "region": "UK",
+      "verified": false
+    },
+    {
+      "name": "GoCardless",
+      "ats": "greenhouse",
+      "token": "gocardless",
+      "region": "UK",
+      "verified": false
+    },
+    {
+      "name": "Checkout.com",
+      "ats": "greenhouse",
+      "token": "checkoutcom",
+      "region": "UK",
+      "verified": false
+    },
+    {
+      "name": "Form3",
+      "ats": "greenhouse",
+      "token": "form3",
+      "region": "UK",
+      "verified": false
+    },
+    {
+      "name": "Thought Machine",
+      "ats": "greenhouse",
+      "token": "thoughtmachine",
+      "region": "UK",
+      "verified": false
+    },
+    {
+      "name": "10x Banking",
+      "ats": "greenhouse",
+      "token": "10xbanking",
+      "region": "UK",
+      "verified": false
+    },
+    {
+      "name": "Griffin",
+      "ats": "ashby",
+      "token": "griffin",
+      "region": "UK",
+      "verified": false
+    },
+    {
+      "name": "ClearBank",
+      "ats": "greenhouse",
+      "token": "clearbank",
+      "region": "UK",
+      "verified": false
+    },
+    {
+      "name": "TrueLayer",
+      "ats": "greenhouse",
+      "token": "truelayer",
+      "region": "UK",
+      "verified": false
+    },
+    {
+      "name": "Yapily",
+      "ats": "greenhouse",
+      "token": "yapily",
+      "region": "UK",
+      "verified": false
+    },
+    {
+      "name": "Codat",
+      "ats": "greenhouse",
+      "token": "codat",
+      "region": "UK",
+      "verified": false
+    },
+    {
+      "name": "Modulr",
+      "ats": "greenhouse",
+      "token": "modulr",
+      "region": "UK",
+      "verified": false
+    },
+    {
+      "name": "Primer",
+      "ats": "greenhouse",
+      "token": "primer",
+      "region": "UK",
+      "verified": false
+    },
+    {
+      "name": "Paddle",
+      "ats": "greenhouse",
+      "token": "paddle",
+      "region": "UK",
+      "verified": false
+    },
+    {
+      "name": "Zilch",
+      "ats": "greenhouse",
+      "token": "zilch",
+      "region": "UK",
+      "verified": false
+    },
+    {
+      "name": "Curve",
+      "ats": "greenhouse",
+      "token": "curve",
+      "region": "UK",
+      "verified": false
+    },
+    {
+      "name": "Cleo",
+      "ats": "greenhouse",
+      "token": "cleo",
+      "region": "UK",
+      "verified": false
+    },
+    {
+      "name": "Freetrade",
+      "ats": "greenhouse",
+      "token": "freetrade",
+      "region": "UK",
+      "verified": false
+    },
+    {
+      "name": "Plum",
+      "ats": "lever",
+      "token": "plum",
+      "region": "UK",
+      "verified": false
+    },
+    {
+      "name": "Zego",
+      "ats": "greenhouse",
+      "token": "zego",
+      "region": "UK",
+      "verified": false
+    },
+    {
+      "name": "Marshmallow",
+      "ats": "greenhouse",
+      "token": "marshmallow",
+      "region": "UK",
+      "verified": false
+    },
+    {
+      "name": "Hokodo",
+      "ats": "lever",
+      "token": "hokodo",
+      "region": "UK",
+      "verified": false
+    },
+    {
+      "name": "Bud Financial",
+      "ats": "greenhouse",
+      "token": "bud",
+      "region": "UK",
+      "verified": false
+    },
+    {
+      "name": "Onfido",
+      "ats": "greenhouse",
+      "token": "onfido",
+      "region": "UK",
+      "verified": false
+    },
+    {
+      "name": "Snyk",
+      "ats": "greenhouse",
+      "token": "snyk",
+      "region": "UK",
+      "verified": false
+    },
+    {
+      "name": "Cerbos",
+      "ats": "ashby",
+      "token": "cerbos",
+      "region": "UK",
+      "verified": false
+    },
+    {
+      "name": "Tessian",
+      "ats": "greenhouse",
+      "token": "tessian",
+      "region": "UK",
+      "verified": false
+    },
+    {
+      "name": "Cloudsmith",
+      "ats": "workable",
+      "token": "cloudsmith",
+      "region": "UK",
+      "verified": false
+    },
+    {
+      "name": "Grafana Labs",
+      "ats": "greenhouse",
+      "token": "grafanalabs",
+      "region": "UK",
+      "verified": false
+    },
+    {
+      "name": "Improbable",
+      "ats": "greenhouse",
+      "token": "improbable",
+      "region": "UK",
+      "verified": false
+    },
+    {
+      "name": "Faculty",
+      "ats": "greenhouse",
+      "token": "faculty",
+      "region": "UK",
+      "verified": false
+    },
+    {
+      "name": "Synthesia",
+      "ats": "ashby",
+      "token": "synthesia",
+      "region": "UK",
+      "verified": false
+    },
+    {
+      "name": "ElevenLabs",
+      "ats": "ashby",
+      "token": "elevenlabs",
+      "region": "UK",
+      "verified": false
+    },
+    {
+      "name": "PolyAI",
+      "ats": "greenhouse",
+      "token": "polyai",
+      "region": "UK",
+      "verified": false
+    },
+    {
+      "name": "Humanloop",
+      "ats": "ashby",
+      "token": "humanloop",
+      "region": "UK",
+      "verified": false
+    },
+    {
+      "name": "V7 Labs",
+      "ats": "ashby",
+      "token": "v7labs",
+      "region": "UK",
+      "verified": false
+    },
+    {
+      "name": "Tractable",
+      "ats": "greenhouse",
+      "token": "tractable",
+      "region": "UK",
+      "verified": false
+    },
+    {
+      "name": "Peak",
+      "ats": "greenhouse",
+      "token": "peakai",
+      "region": "UK",
+      "verified": false
+    },
+    {
+      "name": "Beamery",
+      "ats": "greenhouse",
+      "token": "beamery",
+      "region": "UK",
+      "verified": false
+    },
+    {
+      "name": "Attest",
+      "ats": "greenhouse",
+      "token": "attest",
+      "region": "UK",
+      "verified": false
+    },
+    {
+      "name": "Depop",
+      "ats": "greenhouse",
+      "token": "depop",
+      "region": "UK",
+      "verified": false
+    },
+    {
+      "name": "Deliveroo",
+      "ats": "greenhouse",
+      "token": "deliveroo",
+      "region": "UK",
+      "verified": false
+    },
+    {
+      "name": "Multiverse",
+      "ats": "greenhouse",
+      "token": "multiverse",
+      "region": "UK",
+      "verified": false
+    },
+    {
+      "name": "Pollinate",
+      "ats": "lever",
+      "token": "pollinate",
+      "region": "UK",
+      "verified": false
+    },
+    {
+      "name": "Quantexa",
+      "ats": "greenhouse",
+      "token": "quantexa",
+      "region": "UK",
+      "verified": false
+    },
+    {
+      "name": "Klarna",
+      "ats": "greenhouse",
+      "token": "klarna",
+      "region": "Nordics",
+      "verified": false
+    },
+    {
+      "name": "Spotify",
+      "ats": "lever",
+      "token": "spotify",
+      "region": "Nordics",
+      "verified": false
+    },
+    {
+      "name": "Truecaller",
+      "ats": "greenhouse",
+      "token": "truecaller",
+      "region": "Nordics",
+      "verified": false
+    },
+    {
+      "name": "Tink",
+      "ats": "greenhouse",
+      "token": "tink",
+      "region": "Nordics",
+      "verified": false
+    },
+    {
+      "name": "Voi Technology",
+      "ats": "greenhouse",
+      "token": "voitechnology",
+      "region": "Nordics",
+      "verified": false
+    },
+    {
+      "name": "Einride",
+      "ats": "greenhouse",
+      "token": "einride",
+      "region": "Nordics",
+      "verified": false
+    },
+    {
+      "name": "Epidemic Sound",
+      "ats": "greenhouse",
+      "token": "epidemicsound",
+      "region": "Nordics",
+      "verified": false
+    },
+    {
+      "name": "Mentimeter",
+      "ats": "greenhouse",
+      "token": "mentimeter",
+      "region": "Nordics",
+      "verified": false
+    },
+    {
+      "name": "Kry",
+      "ats": "greenhouse",
+      "token": "kry",
+      "region": "Nordics",
+      "verified": false
+    },
+    {
+      "name": "Northvolt",
+      "ats": "greenhouse",
+      "token": "northvolt",
+      "region": "Nordics",
+      "verified": false
+    },
+    {
+      "name": "Budbee",
+      "ats": "greenhouse",
+      "token": "budbee",
+      "region": "Nordics",
+      "verified": false
+    },
+    {
+      "name": "Anyfin",
+      "ats": "greenhouse",
+      "token": "anyfin",
+      "region": "Nordics",
+      "verified": false
+    },
+    {
+      "name": "Pleo",
+      "ats": "greenhouse",
+      "token": "pleo",
+      "region": "Nordics",
+      "verified": false
+    },
+    {
+      "name": "Templafy",
+      "ats": "greenhouse",
+      "token": "templafy",
+      "region": "Nordics",
+      "verified": false
+    },
+    {
+      "name": "Lunar",
+      "ats": "greenhouse",
+      "token": "lunar",
+      "region": "Nordics",
+      "verified": false
+    },
+    {
+      "name": "Corti",
+      "ats": "greenhouse",
+      "token": "corti",
+      "region": "Nordics",
+      "verified": false
+    },
+    {
+      "name": "Podimo",
+      "ats": "greenhouse",
+      "token": "podimo",
+      "region": "Nordics",
+      "verified": false
+    },
+    {
+      "name": "Trustpilot",
+      "ats": "greenhouse",
+      "token": "trustpilot",
+      "region": "Nordics",
+      "verified": false
+    },
+    {
+      "name": "Wolt",
+      "ats": "greenhouse",
+      "token": "wolt",
+      "region": "Nordics",
+      "verified": false
+    },
+    {
+      "name": "Aiven",
+      "ats": "greenhouse",
+      "token": "aiven",
+      "region": "Nordics",
+      "verified": false
+    },
+    {
+      "name": "Supermetrics",
+      "ats": "greenhouse",
+      "token": "supermetrics",
+      "region": "Nordics",
+      "verified": false
+    },
+    {
+      "name": "Smartly.io",
+      "ats": "greenhouse",
+      "token": "smartly",
+      "region": "Nordics",
+      "verified": false
+    },
+    {
+      "name": "RELEX Solutions",
+      "ats": "smartrecruiters",
+      "token": "RELEXSolutions",
+      "region": "Nordics",
+      "verified": false
+    },
+    {
+      "name": "Cognite",
+      "ats": "greenhouse",
+      "token": "cognite",
+      "region": "Nordics",
+      "verified": false
+    },
+    {
+      "name": "Kahoot",
+      "ats": "greenhouse",
+      "token": "kahoot",
+      "region": "Nordics",
+      "verified": false
+    },
+    {
+      "name": "Oda",
+      "ats": "greenhouse",
+      "token": "oda",
+      "region": "Nordics",
+      "verified": false
+    },
+    {
+      "name": "Bolt",
+      "ats": "greenhouse",
+      "token": "bolt",
+      "region": "Baltics",
+      "verified": false
+    },
+    {
+      "name": "Veriff",
+      "ats": "greenhouse",
+      "token": "veriff",
+      "region": "Baltics",
+      "verified": false
+    },
+    {
+      "name": "Pipedrive",
+      "ats": "greenhouse",
+      "token": "pipedrive",
+      "region": "Baltics",
+      "verified": false
+    },
+    {
+      "name": "Glia",
+      "ats": "greenhouse",
+      "token": "glia",
+      "region": "Baltics",
+      "verified": false
+    },
+    {
+      "name": "Starship Technologies",
+      "ats": "lever",
+      "token": "starship",
+      "region": "Baltics",
+      "verified": false
+    },
+    {
+      "name": "Salv",
+      "ats": "lever",
+      "token": "salv",
+      "region": "Baltics",
+      "verified": false
+    },
+    {
+      "name": "Montonio",
+      "ats": "lever",
+      "token": "montonio",
+      "region": "Baltics",
+      "verified": false
+    },
+    {
+      "name": "Katana",
+      "ats": "lever",
+      "token": "katanamrp",
+      "region": "Baltics",
+      "verified": false
+    },
+    {
+      "name": "Skeleton Technologies",
+      "ats": "lever",
+      "token": "skeletontech",
+      "region": "Baltics",
+      "verified": false
+    },
+    {
+      "name": "Nortal",
+      "ats": "smartrecruiters",
+      "token": "Nortal",
+      "region": "Baltics",
+      "verified": false
+    },
+    {
+      "name": "Vinted",
+      "ats": "greenhouse",
+      "token": "vinted",
+      "region": "Baltics",
+      "verified": false
+    },
+    {
+      "name": "Kilo Health",
+      "ats": "lever",
+      "token": "kilohealth",
+      "region": "Baltics",
+      "verified": false
+    },
+    {
+      "name": "Whatagraph",
+      "ats": "lever",
+      "token": "whatagraph",
+      "region": "Baltics",
+      "verified": false
+    },
+    {
+      "name": "Interactio",
+      "ats": "lever",
+      "token": "interactio",
+      "region": "Baltics",
+      "verified": false
+    },
+    {
+      "name": "Printify",
+      "ats": "greenhouse",
+      "token": "printify",
+      "region": "Baltics",
+      "verified": false
+    },
+    {
+      "name": "Lokalise",
+      "ats": "lever",
+      "token": "lokalise",
+      "region": "Baltics",
+      "verified": false
+    },
+    {
+      "name": "Sonarworks",
+      "ats": "lever",
+      "token": "sonarworks",
+      "region": "Baltics",
+      "verified": false
+    },
+    {
+      "name": "Mapon",
+      "ats": "lever",
+      "token": "mapon",
+      "region": "Baltics",
+      "verified": false
+    },
+    {
+      "name": "Adyen",
+      "ats": "greenhouse",
+      "token": "adyen",
+      "region": "Netherlands",
+      "verified": false
+    },
+    {
+      "name": "Mollie",
+      "ats": "greenhouse",
+      "token": "mollie",
+      "region": "Netherlands",
+      "verified": false
+    },
+    {
+      "name": "bunq",
+      "ats": "greenhouse",
+      "token": "bunq",
+      "region": "Netherlands",
+      "verified": false
+    },
+    {
+      "name": "Backbase",
+      "ats": "greenhouse",
+      "token": "backbase",
+      "region": "Netherlands",
+      "verified": false
+    },
+    {
+      "name": "Bird (MessageBird)",
+      "ats": "greenhouse",
+      "token": "messagebird",
+      "region": "Netherlands",
+      "verified": false
+    },
+    {
+      "name": "Picnic",
+      "ats": "greenhouse",
+      "token": "picnic",
+      "region": "Netherlands",
+      "verified": false
+    },
+    {
+      "name": "Framer",
+      "ats": "ashby",
+      "token": "framer",
+      "region": "Netherlands",
+      "verified": false
+    },
+    {
+      "name": "Miro",
+      "ats": "greenhouse",
+      "token": "miro",
+      "region": "Netherlands",
+      "verified": false
+    },
+    {
+      "name": "Catawiki",
+      "ats": "greenhouse",
+      "token": "catawiki",
+      "region": "Netherlands",
+      "verified": false
+    },
+    {
+      "name": "Otrium",
+      "ats": "greenhouse",
+      "token": "otrium",
+      "region": "Netherlands",
+      "verified": false
+    },
+    {
+      "name": "WeTransfer",
+      "ats": "greenhouse",
+      "token": "wetransfer",
+      "region": "Netherlands",
+      "verified": false
+    },
+    {
+      "name": "Castor",
+      "ats": "greenhouse",
+      "token": "castoredc",
+      "region": "Netherlands",
+      "verified": false
+    },
+    {
+      "name": "Sendcloud",
+      "ats": "greenhouse",
+      "token": "sendcloud",
+      "region": "Netherlands",
+      "verified": false
+    },
+    {
+      "name": "Tiqets",
+      "ats": "greenhouse",
+      "token": "tiqets",
+      "region": "Netherlands",
+      "verified": false
+    },
+    {
+      "name": "Studocu",
+      "ats": "greenhouse",
+      "token": "studocu",
+      "region": "Netherlands",
+      "verified": false
+    },
+    {
+      "name": "Recharge",
+      "ats": "greenhouse",
+      "token": "rechargepayments",
+      "region": "Netherlands",
+      "verified": false
+    },
+    {
+      "name": "Nmbrs",
+      "ats": "recruitee",
+      "token": "nmbrs",
+      "region": "Netherlands",
+      "verified": false
+    },
+    {
+      "name": "Dashmote",
+      "ats": "recruitee",
+      "token": "dashmote",
+      "region": "Netherlands",
+      "verified": false
+    },
+    {
+      "name": "Intercom",
+      "ats": "greenhouse",
+      "token": "intercom",
+      "region": "Ireland",
+      "verified": false
+    },
+    {
+      "name": "Tines",
+      "ats": "ashby",
+      "token": "tines",
+      "region": "Ireland",
+      "verified": false
+    },
+    {
+      "name": "Wayflyer",
+      "ats": "greenhouse",
+      "token": "wayflyer",
+      "region": "Ireland",
+      "verified": false
+    },
+    {
+      "name": "Flipdish",
+      "ats": "greenhouse",
+      "token": "flipdish",
+      "region": "Ireland",
+      "verified": false
+    },
+    {
+      "name": "LetsGetChecked",
+      "ats": "greenhouse",
+      "token": "letsgetchecked",
+      "region": "Ireland",
+      "verified": false
+    },
+    {
+      "name": "Workhuman",
+      "ats": "smartrecruiters",
+      "token": "Workhuman",
+      "region": "Ireland",
+      "verified": false
+    },
+    {
+      "name": "Ory",
+      "ats": "ashby",
+      "token": "ory",
+      "region": "Germany",
+      "verified": false
+    },
+    {
+      "name": "N26",
+      "ats": "greenhouse",
+      "token": "n26",
+      "region": "Germany",
+      "verified": false
+    },
+    {
+      "name": "Personio",
+      "ats": "greenhouse",
+      "token": "personio",
+      "region": "Germany",
+      "verified": false
+    },
+    {
+      "name": "Celonis",
+      "ats": "greenhouse",
+      "token": "celonis",
+      "region": "Germany",
+      "verified": false
+    },
+    {
+      "name": "GetYourGuide",
+      "ats": "greenhouse",
+      "token": "getyourguide",
+      "region": "Germany",
+      "verified": false
+    },
+    {
+      "name": "SoundCloud",
+      "ats": "greenhouse",
+      "token": "soundcloud",
+      "region": "Germany",
+      "verified": false
+    }
+  ]
+}
