@@ -29,7 +29,7 @@ def check_dependencies():
 
 # ── URL sanitization ─────────────────────────────────────────────────────────
 def sanitize_url(url: str) -> str:
-    """Remove shell escape backslashes (e.g. \? \& \=) from URLs."""
+    r"""Remove shell escape backslashes (e.g. \? \& \=) from URLs."""
     clean = url.replace("\\?", "?").replace("\\&", "&").replace("\\=", "=")
     clean = unquote(clean)  # also decode any %xx encoding
     if clean != url:
@@ -89,6 +89,8 @@ def build_command(url: str, args) -> list[str]:
         cmd += ["--write-auto-subs", "--sub-lang", "en"]
     if args.cookies:
         cmd += ["--cookies", args.cookies]
+    if args.cookies_from_browser:
+        cmd += ["--cookies-from-browser", args.cookies_from_browser]
     if args.verbose:
         cmd += ["--verbose"]
     else:
@@ -181,6 +183,11 @@ Examples:
     parser.add_argument(
         "--cookies", metavar="FILE",
         help="Cookies file for age-restricted/private videos (Netscape format)"
+    )
+    parser.add_argument(
+        "-b", "--cookies-from-browser", metavar="BROWSER",
+        help="Load cookies from a browser (e.g. firefox, chrome, brave) "
+             "to get past YouTube's \"Sign in to confirm you're not a bot\""
     )
     parser.add_argument(
         "-v", "--verbose", action="store_true",
