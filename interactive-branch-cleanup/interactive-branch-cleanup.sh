@@ -1,6 +1,6 @@
 #!/bin/bash
 
-// we need to format the branches; otherwise from the current branch, this script show unusual behaviour
+# we need to format the branches; otherwise from the current branch, this script show unusual behaviour
 for b in $(git branch --format="%(refname:short)" | cat); do
 
     if [[ "$b" == "$(git branch --show-current)" ]]; then
